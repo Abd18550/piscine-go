@@ -1,3 +1,3 @@
 #! /bin/bash
 
-echo "hello aabudawo"
+echo "Hello aabudawo!"
