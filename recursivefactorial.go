@@ -1,7 +1,7 @@
 package piscine
 
 func RecursiveFactorial(index int) int {
-	if index < 0 {
+	if index < 0 || index > 20 {
 		return 0
 	}
 	if index == 0 {
@@ -11,10 +11,7 @@ func RecursiveFactorial(index int) int {
 		return 1
 	}
 	if index > 1 {
-		result = index * RecursiveFactorial(index-1)
-		return result
+		return index * RecursiveFactorial(index-1)
 	}
-	if result > 1000000000000000000 {
-	return 0
-	}
+	
 }
