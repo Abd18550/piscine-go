@@ -11,7 +11,8 @@ func RecursiveFactorial(index int) int {
 		return 1
 	}
 	if index > 1 {
-		return index * RecursiveFactorial(index-1)
+		result = index * RecursiveFactorial(index-1)
+		return result
 	}
 	if result > 1000000000000000000 {
 	return 0
