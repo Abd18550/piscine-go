@@ -1,6 +1,6 @@
 package piscine
 
-func recursiveFactorial(index int) int {
+func RecursiveFactorial(index int) int {
 	if index < 0 {
 		return 0
 	}
