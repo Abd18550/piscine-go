@@ -11,7 +11,7 @@ func RecursiveFactorial(index int) int {
 		return 1
 	}
 	if index > 1 {
-		return index * recursiveFactorial(index-1)
+		return index * RecursiveFactorial(index-1)
 	}
 	return 0
 }
