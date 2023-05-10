@@ -1,4 +1,4 @@
-package main
+package piscine
 
 func RecursivePower(r int, power int) int {
 	if power < 0 || power > 20 {
