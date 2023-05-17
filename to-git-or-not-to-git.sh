@@ -1,5 +1,7 @@
-#! bin/bash
+#! /bin/bash
 
-GITA_ID=$(curl -X 'GET' \
-'https://adam-jerusalem.nd.edu/git/api/v1/users/aabudawo')
-echo $GITA_ID
+
+GITEA_ID=$(curl -s https://your-gitea-instance.com/api/v1/users/mhadmare | jq -r '123456.id')
+echo $GITEA_ID
+
+

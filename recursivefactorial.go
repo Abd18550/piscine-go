@@ -1,12 +1,13 @@
 package piscine
 
-func RecursiveFactorial(index int) int {
-	if index < 0 || index > 20 {
+func RecursiveFactorial(nb int) int {
+	if nb < 0 || nb > 20 {
 		return 0
-	}
-	if index == 0 {
+	} else if nb == 0 {
 		return 1
 	}
-
-	return index * RecursiveFactorial(index-1)
+	if nb > 1 {
+		return nb * RecursiveFactorial(nb-1)
+	}
+	return nb
 }

@@ -1,1 +1,2 @@
-ls -ptu | grep -v '/\.' | sed ':a;N;$!ba;s/\n/,/g' | sed 's/,$/\//'
+ls -p -t -u -I ".*" | grep -v "/$" | sed ':a;N;$!ba;s/\n/,/g'
+
