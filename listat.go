@@ -5,12 +5,12 @@ type NodeL struct {
 	Next *NodeL
 }
 
-func ListAt(head *NodeL, pos int) *NodeL {
-	if head == nil || pos < 0 {
+func ListAt(l *NodeL, pos int) *NodeL {
+	if l == nil || pos < 0 {
 		return nil
 	}
 
-	current := head
+	current := l
 	for i := 0; i < pos; i++ {
 		if current.Next == nil {
 			return nil
