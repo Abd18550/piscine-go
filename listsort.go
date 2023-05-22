@@ -1,6 +1,6 @@
 package piscine
 
-type NodeI struct {
+type NodeI1 struct {
 	Data int
 	Next *NodeI
 }
