@@ -1,6 +1,6 @@
 package piscine
 
-type NodeL struct {
+type NodeL1 struct {
 	Data interface{}
 	Next *NodeL
 }

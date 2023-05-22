@@ -1,16 +1,16 @@
 package piscine
 
-type NodeL1 struct {
+type NodeL struct {
 	Data interface{}
 	Next *NodeL
 }
 
-type List1 struct {
+type List struct {
 	Head *NodeL
 	Tail *NodeL
 }
 
-func ListPushBack(l *List1, data interface{}) {
+func ListPushBack(l *List, data interface{}) {
 	newNode := &NodeL{
 		Data: data,
 		Next: nil,
