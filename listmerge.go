@@ -10,25 +10,16 @@ type List1 struct {
 	Tail *NodeL
 }
 
-func ListRemoveIf(l *List, data_ref interface{}) {
-	current := l.Head
-	var prev *NodeL
+func ListMerge(l1 *List, l2 *List) {
+	if l2.Head == nil {
+		return
+	}
 
-	for current != nil {
-		if current.Data == data_ref {
-			if prev == nil {
-				l.Head = current.Next
-			} else {
-				prev.Next = current.Next
-			}
-
-			if current.Next == nil {
-				l.Tail = prev
-			}
-		} else {
-			prev = current
-		}
-
-		current = current.Next
+	if l1.Head == nil {
+		l1.Head = l2.Head
+		l1.Tail = l2.Tail
+	} else {
+		l1.Tail.Next = l2.Head
+		l1.Tail = l2.Tail
 	}
 }
