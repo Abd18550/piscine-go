@@ -1,25 +1,38 @@
 package piscine
 
-func Add2_node(l *List) {
+type NodeL1 struct {
+	Data interface{}
+	Next *NodeL
+}
+
+type List1 struct {
+	Head *NodeL
+	Tail *NodeL
+}
+
+func ListForEach(l *List, f func(*NodeL)) {
 	current := l.Head
 
 	for current != nil {
-		if val, ok := current.Data.(int); ok {
-			current.Data = val + 2
-		}
-
+		f(current)
 		current = current.Next
 	}
 }
 
-func Subtract3_node(l *List) {
-	current := l.Head
+func Add2_node(node *NodeL) {
+	switch node.Data.(type) {
+	case int:
+		node.Data = node.Data.(int) + 2
+	case string:
+		node.Data = node.Data.(string) + "2"
+	}
+}
 
-	for current != nil {
-		if val, ok := current.Data.(int); ok {
-			current.Data = val - 3
-		}
-
-		current = current.Next
+func Subtract3_node(node *NodeL) {
+	switch node.Data.(type) {
+	case int:
+		node.Data = node.Data.(int) - 3
+	case string:
+		node.Data = node.Data.(string) + "-3"
 	}
 }
