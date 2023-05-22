@@ -10,15 +10,14 @@ type List struct {
 	Tail *NodeL
 }
 
-func ListPushFront(l *List, data interface{}) {
-	newNode := &NodeL{
-		Data: data,
-		Next: l.Head,
+func ListSize(l *List) int {
+	count := 0
+	current := l.Head
+
+	for current != nil {
+		count++
+		current = current.Next
 	}
 
-	l.Head = newNode
-
-	if l.Tail == nil {
-		l.Tail = newNode
-	}
+	return count
 }
