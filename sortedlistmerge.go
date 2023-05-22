@@ -6,6 +6,7 @@ type NodeI struct {
 }
 
 func SortedListMerge(n1 *NodeI, n2 *NodeI) *NodeI {
+	// Handle base cases
 	if n1 == nil {
 		return n2
 	}
@@ -13,8 +14,10 @@ func SortedListMerge(n1 *NodeI, n2 *NodeI) *NodeI {
 		return n1
 	}
 
-	// Initialize the result list with the smaller head node
+	// Initialize the result list
 	var result *NodeI
+
+	// Set the head of the result list
 	if n1.Data <= n2.Data {
 		result = n1
 		n1 = n1.Next
@@ -23,6 +26,7 @@ func SortedListMerge(n1 *NodeI, n2 *NodeI) *NodeI {
 		n2 = n2.Next
 	}
 
+	// Pointer to track the current node in the result list
 	current := result
 
 	// Merge the remaining nodes from both lists
@@ -40,8 +44,7 @@ func SortedListMerge(n1 *NodeI, n2 *NodeI) *NodeI {
 	// Attach the remaining nodes, if any
 	if n1 != nil {
 		current.Next = n1
-	}
-	if n2 != nil {
+	} else if n2 != nil {
 		current.Next = n2
 	}
 
