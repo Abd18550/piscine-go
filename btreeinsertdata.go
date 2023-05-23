@@ -1,18 +1,40 @@
 package piscine
 
 type TreeNode struct {
-	left, right *TreeNode
-	Data        string
+	Left, Right, Parent *TreeNode
+	Data                string
 }
 
 func BTreeInsertData(root *TreeNode, data string) *TreeNode {
+	newNode := &TreeNode{
+		Data: data,
+	}
+
 	if root == nil {
-		return &TreeNode{Data: data}
+		return newNode
 	}
-	if data < root.Data {
-		root.left = BTreeInsertData(root.left, data)
-	} else {
-		root.right = BTreeInsertData(root.right, data)
+
+	current := root
+	for {
+		if data < current.Data {
+			if current.Left == nil {
+				current.Left = newNode
+				newNode.Parent = current
+				break
+			}
+			current = current.Left
+		} else if data > current.Data {
+			if current.Right == nil {
+				current.Right = newNode
+				newNode.Parent = current
+				break
+			}
+			current = current.Right
+		} else {
+			// Duplicate data, handle it as per your requirement
+			break
+		}
 	}
+
 	return root
 }
