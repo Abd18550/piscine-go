@@ -2,17 +2,17 @@ package piscine
 
 type TreeNode struct {
 	left, right *TreeNode
-	data        string
+	Data        string
 }
 
-func BTreeInsertData(root *TreeNode, elem string) *TreeNode {
+func BTreeInsertData(root *TreeNode, data string) *TreeNode {
 	if root == nil {
-		return &TreeNode{data: elem}
+		return &TreeNode{Data: data}
 	}
-	if elem < root.data {
-		root.left = BTreeInsertData(root.left, elem)
+	if data < root.Data {
+		root.left = BTreeInsertData(root.left, data)
 	} else {
-		root.right = BTreeInsertData(root.right, elem)
+		root.right = BTreeInsertData(root.right, data)
 	}
 	return root
 }
