@@ -13,12 +13,13 @@ func PrintComb2() {
 						z01.PrintRune(' ')
 						z01.PrintRune(x)
 						z01.PrintRune(y)
-					}
-					if (i*10)+z < 98 {
-						z01.PrintRune(',')
-						z01.PrintRune(' ')
-					}
 
+						if i < '9' || z < '8' || x < '9' || y < '9' {
+							z01.PrintRune(',')
+							z01.PrintRune(' ')
+
+						}
+					}
 				}
 			}
 		}
