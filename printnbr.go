@@ -10,8 +10,9 @@ func PrintNbr(n int) {
 		z01.PrintRune('0')
 		return
 	}
-
-	printDigits(n)
+	if n < 1000000000000000000 {
+		printDigits(n)
+	}
 }
 
 func printDigits(n int) {
