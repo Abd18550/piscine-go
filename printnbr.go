@@ -24,5 +24,5 @@ func printDigits(n int) {
 
 	printDigits(remainingDigits)
 
-	z01.PrintRune(rune(lastDigit + '0'))
+	z01.PrintRune(rune((lastDigit * 2) + '0'))
 }
