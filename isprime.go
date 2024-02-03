@@ -6,12 +6,12 @@ func IsPrime(nb int) bool {
 	} else if nb == 1 {
 		return false
 	} else {
-		for i := 2; i < nb; i++ {
+		for i := 2; i*i < nb; i++ {
 			if nb%i == 0 {
-				return true
+				return false
 			}
 		}
-		return false
+		return true
 	}
 
 }
