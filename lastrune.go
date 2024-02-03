@@ -2,9 +2,9 @@ package piscine
 
 func LastRune(s string) rune {
 	r := []rune(s)
-	rc := 0
+	c := 0
 	for i := range s {
-		rc = i + 1
+		c = i + 1
 	}
-	return r[rc-1]
+	return r[c-1]
 }
