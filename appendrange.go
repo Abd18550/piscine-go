@@ -5,10 +5,10 @@ func AppendRange(min, max int) []int {
 		return nil
 	}
 
-	result := make([]int, max-min)
-	for i := range result {
-		result[i] = min + i
+	results := make([]int, max-min)
+	for i := range results {
+		results[i] = min + i
 	}
 
-	return result
+	return results
 }
