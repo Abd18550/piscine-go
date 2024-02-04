@@ -1,5 +1,6 @@
 package piscine
 
 func StrLen(s string) int {
-	return int(len(s))
+	i := []rune(s)
+  return len(i)
 }
