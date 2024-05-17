@@ -17,8 +17,8 @@ func main() {
 
 func IsSorted(f func(a, b int) int, a []int) bool {
 
-	for index, num := range a[:len(a)-1] {
-		result := f(num, a[index+1])
+	for index, num1 := range a[:len(a)-1] {
+		result := f(num1, a[index+1])
 		if result >= 0 {
 			return false
 		}
