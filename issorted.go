@@ -4,11 +4,13 @@ func IsSorted(f func(a, b int) int, a []int) bool {
 	var arr []int
 	var found1 bool
 	var found2 bool
-	for index, num := range a[:len(a)-2] {
-		if num > 0 && a[index+1] < 0 && a[index+2] > 0 {
-			return false
-		} else if num < 0 && a[index+1] > 0 && a[index+2] < 0 {
-			return false
+	if len(a) >= 3 {
+		for index, num := range a[:len(a)-2] {
+			if num > 0 && a[index+1] < 0 && a[index+2] > 0 {
+				return false
+			} else if num < 0 && a[index+1] > 0 && a[index+2] < 0 {
+				return false
+			}
 		}
 	}
 	for index, num := range a[:len(a)-1] {
@@ -23,7 +25,7 @@ func IsSorted(f func(a, b int) int, a []int) bool {
 			found2 = true
 		}
 	}
-	if found1 && found2 {
+	if found1 == true && found2 == true {
 		return false
 	} else {
 		return true
