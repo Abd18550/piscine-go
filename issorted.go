@@ -5,7 +5,7 @@ import (
 )
 
 func main() {
-	a1 := []int{0, 1, 2, 3, 4, 5}
+	a1 := []int{0, 0, 2, 3, 4, 5}
 	a2 := []int{0, 2, 1, 3}
 
 	result1 := IsSorted(f, a1)
@@ -16,7 +16,6 @@ func main() {
 }
 
 func IsSorted(f func(a, b int) int, a []int) bool {
-
 	for index, num := range a[:len(a)-1] {
 		result := f(num, a[index+1])
 		if result >= 0 {
@@ -25,6 +24,7 @@ func IsSorted(f func(a, b int) int, a []int) bool {
 	}
 	return true
 }
+
 func f(a, b int) int {
 	return a - b
 }
