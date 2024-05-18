@@ -15,6 +15,10 @@ func main() {
 		var result int
 		num := 9223372036854775807
 
+		if (arg1 >= num || arg2 >= num) || (arg1 <= -num || arg2 <= -num) {
+			return
+		}
+
 		switch operator {
 		case "+":
 			result = arg1 + arg2
