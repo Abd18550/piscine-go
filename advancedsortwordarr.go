@@ -4,7 +4,7 @@ func AdvancedSortWordArr(a []string, f func(a, b string) int) {
 	for i := 0; i < len(a)-1; i++ {
 		min := i
 		for j := i + 1; j < len(a); j++ {
-			if f(a[i], a[j]) > 0 {
+			if f(a[min], a[j]) > 0 {
 				min = j
 			}
 		}
