@@ -24,13 +24,13 @@ func main() {
 			result = arg1 * arg2
 		case "/":
 			if arg2 == 0 {
-				os.Stdout.WriteString("No division by 0")
+				os.Stdout.WriteString("No division by 0" + "\n")
 				return
 			}
 			result = arg1 / arg2
 		case "%":
 			if arg2 == 0 {
-				os.Stdout.WriteString("No modulo by 0")
+				os.Stdout.WriteString("No modulo by 0" + "\n")
 				return
 			}
 			result = arg1 % arg2
@@ -38,7 +38,7 @@ func main() {
 			return
 		}
 		if result < num && result > -num {
-			os.Stdout.WriteString(Itoa(result))
+			os.Stdout.WriteString(Itoa(result) + "\n")
 		}
 	}
 }
